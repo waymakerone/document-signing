@@ -4,18 +4,51 @@
   "description": "Upload documents, assign signers, collect electronic signatures, and track signing status — powered by Commander Tables, Docs, and Storage",
   "category": "tool",
   "framework": "react",
-  "tags": ["react", "typescript", "signing", "esignature", "contracts", "documents", "legal", "agreements"],
+  "tags": [
+    "react",
+    "typescript",
+    "signing",
+    "esignature",
+    "contracts",
+    "documents",
+    "legal",
+    "agreements"
+  ],
   "is_featured": true,
   "difficulty": "intermediate",
   "estimated_time": "3-4 hours",
-  "commander_tools": ["Tables", "Docs", "Contacts"],
+  "commander_tools": [
+    "Tables",
+    "Docs",
+    "Contacts"
+  ],
   "app_type": "ex",
   "sections": [
-    { "id": "upload-recipients", "name": "Upload & Recipients", "purpose": "Upload PDF, add signers with email and signing order, then send" },
-    { "id": "field-placement", "name": "Field Placement", "purpose": "Drag signature, initials, date, and text fields onto PDF pages" },
-    { "id": "signing-page", "name": "Signing Page", "purpose": "Signer opens link, sees highlighted fields, draws or types signature" },
-    { "id": "signed-pdf", "name": "Signed PDF & Audit", "purpose": "Final signed PDF with embedded signatures and full audit trail" },
-    { "id": "templates-dashboard", "name": "Templates & Dashboard", "purpose": "Save reusable templates, status dashboard, and completion tracking" }
+    {
+      "id": "upload-recipients",
+      "name": "Upload & Recipients",
+      "purpose": "Upload PDF, add signers with email and signing order, then send"
+    },
+    {
+      "id": "field-placement",
+      "name": "Field Placement",
+      "purpose": "Drag signature, initials, date, and text fields onto PDF pages"
+    },
+    {
+      "id": "signing-page",
+      "name": "Signing Page",
+      "purpose": "Signer opens link, sees highlighted fields, draws or types signature"
+    },
+    {
+      "id": "signed-pdf",
+      "name": "Signed PDF & Audit",
+      "purpose": "Final signed PDF with embedded signatures and full audit trail"
+    },
+    {
+      "id": "templates-dashboard",
+      "name": "Templates & Dashboard",
+      "purpose": "Save reusable templates, status dashboard, and completion tracking"
+    }
   ],
   "design": {
     "colorPalette": "Trustworthy — indigo (#4F46E5) primary, green for completed, yellow for pending, red for declined",
@@ -26,5 +59,13 @@
   "starter_prompt": "I want to build a document signing tool using the WaymakerOS Document Signing blueprint. Use host_blueprint_get with blueprint_id \"document-signing\" to get the full blueprint, then guide me through building it.",
   "seo_title": "Document Signing App Template — Build with AI | WaymakerOS",
   "seo_description": "Build a custom e-signature app with PDF field placement, signatures, and audit trail. Replaces DocuSign — built on your data.",
-  "seo_keywords": ["document signing template", "e-signature app builder", "electronic signature tool"]
+  "seo_keywords": [
+    "document signing template",
+    "e-signature app builder",
+    "electronic signature tool"
+  ],
+  "topics": [
+    "operations",
+    "legal"
+  ]
 }
